@@ -1,0 +1,8 @@
+# Python 3.12
+tensorflow==2.16.1
+keras==3.10.0
+numpy>=1.26,<2
+pandas>=2.2,<3
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+ipykernel>=6
